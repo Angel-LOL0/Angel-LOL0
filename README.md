@@ -1,61 +1,102 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/palette/macchiato.png" width="600px" />
-<h1 id="hola-soy-angel-salvador">¡Hola! Soy Angel Salvador</h1>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=CBA6F7&center=true&vCenter=true&random=true&width=435&lines=Desarrollador+Full+Stack;Amante+del+C%C3%B3digo+Limpio;Siempre+Aprendiendo" alt="Typing SVG" />
+
+<img src="./assets/hero.svg" width="100%" alt="¡Hola, mundo! Soy Angel Salvador, desarrollador full stack" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=3500&pause=1000&color=73EFF7&center=true&vCenter=true&width=600&height=50&lines=Desarrollador+Full+Stack;Amante+del+c%C3%B3digo+limpio;Siempre+aprendiendo;Subiendo+de+nivel+en+Rust..." alt="Desarrollador Full Stack, amante del código limpio, siempre aprendiendo" />
+
 </div>
-<h2 id="sobre-mi">💭 Sobre mí</h2>
-<pre><code class="language-javascript">const developer = {
-    nombre: &quot;Angel Salvador&quot;,
-    ubicación: &quot;🌎 Estado de México, México&saquot;,
-    código: [&quot;JavaScript&quot;, &quot;Python&quot;, &quot;TypeScript&quot;],
+
+<img src="./assets/titulo-sobre-mi.svg" width="100%" alt="Sobre mí" />
+
+<img src="./assets/player-card.svg" width="100%" alt="Angel Salvador, desarrollador full stack del Estado de México. JavaScript, TypeScript y Python. Aprendiendo Rust. Café, gaming y lectura." />
+
+<details>
+<summary><b>🕹️ Ver código fuente del personaje</b></summary>
+
+```javascript
+const developer = {
+    nombre: "Angel Salvador",
+    ubicación: "🌎 Estado de México, México",
+    código: ["JavaScript", "Python", "TypeScript"],
     tecnologías: {
-        frontend: [&quot;React&quot;, &quot;Astro&quot;],
-        backend: [&quot;Node.js&quot;, &quot;Express&quot;, &quot;FastAPI&quot;],
-        databases: [&quot;MongoDB&quot;],
+        frontend: ["React", "Astro"],
+        backend: ["Node.js", "Express", "FastAPI"],
+        databases: ["MongoDB"],
     },
-    actualmenteLearning: &quot;Rust 🦀&quot;,
-    hobbies: [&quot;☕ Café&quot;, &quot;🎮 Gaming&quot;, &quot;📚 Lectura&quot;]
+    actualmenteLearning: "Rust 🦀",
+    hobbies: ["☕ Café", "🎮 Gaming", "📚 Lectura"]
 };
-</code></pre>
-<h2 id="stack-tecnologico">🛠️ Stack Tecnológico</h2>
+```
+
+</details>
+
+<img src="./assets/titulo-inventario.svg" width="100%" alt="Inventario: stack tecnológico" />
+
 <div align="center">
-<h3 id="lenguajes">Lenguajes</h3>
-<p><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=1E1E2E&amp;labelColor=CBA6F7" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=CDD6F4&amp;labelColor=89B4FA" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=CDD6F4&amp;labelColor=F9E2AF" alt="Python" /></p>
-<h3 id="frontend">Frontend</h3>
-<p><img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&amp;logo=react&amp;logoColor=1E1E2E&amp;labelColor=89DCEB" alt="React" />
-<img src="https://img.shields.io/badge/Astro-4FC08D?style=for-the-badge&amp;logo=Astro&amp;logoColor=1E1E2E&amp;labelColor=A6E3A1" alt="Astro" />
-<img src="https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&amp;logo=tailwind-css&amp;logoColor=CDD6F4&amp;labelColor=94E2D5" alt="TailwindCSS" /></p>
-<h3 id="backend">Backend</h3>
-<p><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=node.js&amp;logoColor=1E1E2E&amp;labelColor=A6E3A1" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&amp;logo=express&amp;logoColor=CDD6F4&amp;labelColor=6C7086" alt="Express" /></p>
-<h3 id="tools">Tools</h3>
-<p><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=CDD6F4&amp;labelColor=F38BA8" alt="Git" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&amp;logo=visual-studio-code&amp;logoColor=CDD6F4&amp;labelColor=89B4FA" alt="VS Code" /></p>
+
+<h3>🔮 Lenguajes</h3>
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-1A1C2C?style=for-the-badge&logo=javascript&logoColor=black&labelColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-1A1C2C?style=for-the-badge&logo=typescript&logoColor=white&labelColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-1A1C2C?style=for-the-badge&logo=python&logoColor=black&labelColor=FFCD75" alt="Python" />
+</p>
+<h3>🛡️ Frontend</h3>
+<p>
+  <img src="https://img.shields.io/badge/React-1A1C2C?style=for-the-badge&logo=react&logoColor=black&labelColor=73EFF7" alt="React" />
+  <img src="https://img.shields.io/badge/Astro-1A1C2C?style=for-the-badge&logo=astro&logoColor=black&labelColor=EF7D57" alt="Astro" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-1A1C2C?style=for-the-badge&logo=tailwindcss&logoColor=black&labelColor=41A6F6" alt="Tailwind CSS" />
+</p>
+<h3>⚔️ Backend y bases de datos</h3>
+<p>
+  <img src="https://img.shields.io/badge/Node.js-1A1C2C?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=38B764" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-1A1C2C?style=for-the-badge&logo=express&logoColor=white&labelColor=566C86" alt="Express" />
+  <img src="https://img.shields.io/badge/FastAPI-1A1C2C?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=257179" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/MongoDB-1A1C2C?style=for-the-badge&logo=mongodb&logoColor=black&labelColor=A7F070" alt="MongoDB" />
+</p>
+<h3>🧰 Herramientas</h3>
+<p>
+  <img src="https://img.shields.io/badge/Git-1A1C2C?style=for-the-badge&logo=git&logoColor=white&labelColor=B13E53" alt="Git" />
+  <img src="https://img.shields.io/badge/VS_Code-1A1C2C?style=for-the-badge&logo=vscodium&logoColor=white&labelColor=3B5DC9" alt="VS Code" />
+</p>
+<h3>🌱 En entrenamiento</h3>
+<p>
+  <img src="https://img.shields.io/badge/Rust-1A1C2C?style=for-the-badge&logo=rust&logoColor=black&labelColor=EF7D57" alt="Rust" />
+</p>
+
 </div>
-<h2 id="estadisticas-de-github">📊 Estadísticas de GitHub</h2>
+
+<img src="./assets/titulo-stats.svg" width="100%" alt="Estadísticas de GitHub" />
+
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Angel-LOL0&show_icons=true&theme=catppuccin_mocha&include_all_commits=true&count_private=true&bg_color=1E1E2E&title_color=CBA6F7&icon_color=CBA6F7&text_color=CDD6F4&border_color=6C7086"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Angel-LOL0&layout=compact&langs_count=8&theme=catppuccin_mocha&bg_color=1E1E2E&title_color=CBA6F7&text_color=CDD6F4&border_color=6C7086"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=Angel-LOL0&show_icons=true&include_all_commits=true&bg_color=1A1C2C&title_color=FFCD75&icon_color=73EFF7&text_color=F4F4F4&border_color=FFCD75&border_radius=0" alt="Estadísticas de GitHub de Angel" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Angel-LOL0&layout=compact&langs_count=8&bg_color=1A1C2C&title_color=FFCD75&icon_color=73EFF7&text_color=F4F4F4&border_color=FFCD75&border_radius=0" alt="Lenguajes más usados" />
+  <br />
+  <img src="https://streak-stats.demolab.com/?user=Angel-LOL0&background=1A1C2C&border=FFCD75&stroke=566C86&ring=73EFF7&fire=EF7D57&currStreakLabel=FFCD75&sideLabels=73EFF7&currStreakNum=F4F4F4&sideNums=F4F4F4&dates=94B0C2&border_radius=0" alt="Racha de contribuciones" />
+
+  <h3>🐍 Minijuego: la serpiente de mis contribuciones</h3>
+  <img src="https://raw.githubusercontent.com/Angel-LOL0/Angel-LOL0/output/snake.svg" width="100%" alt="Serpiente recorriendo el gráfico de contribuciones" />
 </div>
+
+<img src="./assets/titulo-misiones.svg" width="100%" alt="Misiones: proyectos destacados" />
+
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Angel-LOL0&theme=catppuccin-mocha&background=1E1E2E&border=6C7086&stroke=6C7086&ring=CBA6F7&fire=F38BA8&currStreakLabel=CDD6F4&sideLabels=CBA6F7&currStreakNum=CDD6F4&dates=6C7086&sideNums=CBA6F7" alt="GitHub Streak" />
+  <a href="https://github.com/Angel-LOL0/Bajo-del-Radar">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Angel-LOL0&repo=Bajo-del-Radar&bg_color=1A1C2C&title_color=FFCD75&icon_color=73EFF7&text_color=F4F4F4&border_color=FFCD75&border_radius=0" alt="Proyecto Bajo del Radar" />
+  </a>
 </div>
-<h2 id="proyectos-destacados">🚀 Proyectos Destacados</h2>
+
+<img src="./assets/titulo-conecta.svg" width="100%" alt="Conecta conmigo" />
+
 <div align="center">
-<p><a href="https://github.com/Angel-LOL0/Bajo-del-Radar"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Angel-LOL0&amp;repo=Bajo-del-Radar&amp;theme=catppuccin_mocha&amp;bg_color=1E1E2E&amp;title_color=CBA6F7&amp;icon_color=F5C2E7&amp;text_color=CDD6F4&amp;border_color=6C7086" alt="Proyecto 1" /></a></p>
+  <a href="https://x.com/angelsa70784544"><img src="https://img.shields.io/badge/X_%2F_Twitter-1A1C2C?style=for-the-badge&logo=x&logoColor=black&labelColor=41A6F6" alt="X / Twitter" /></a>
+  <a href="https://angel-portfolio-web.netlify.app"><img src="https://img.shields.io/badge/Portfolio-1A1C2C?style=for-the-badge&logo=googlechrome&logoColor=black&labelColor=FFCD75" alt="Portfolio" /></a>
+  <a href="mailto:angel.salvador.ceroseis@gmail.com"><img src="https://img.shields.io/badge/Email-1A1C2C?style=for-the-badge&logo=gmail&logoColor=white&labelColor=B13E53" alt="Email" /></a>
 </div>
-<h2 id="conecta-conmigo">📫 Conecta conmigo</h2>
+
+<br />
+
 <div align="center">
-<a href="https://x.com/angelsa70784544"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&amp;logo=twitter&amp;logoColor=CDD6F4&amp;labelColor=89DCEB" alt="X/Twitter" /></a>
-<a href="https://angel-portfolio-web.netlify.app"><img src="https://img.shields.io/badge/Portfolio-FF69B4?style=for-the-badge&amp;logo=google-chrome&amp;logoColor=CDD6F4&amp;labelColor=F5C2E7" alt="Portfolio" /></a>
-<a href="mailto:angel.salvador.ceroseis@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=CDD6F4&amp;labelColor=F38BA8" alt="Email" /></a></p>
-</div>
-<hr />
-<div align="center">
-  
-### 💜 Gracias por visitar mi perfil
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&text=Happy%20Coding!&fontSize=40&fontColor=CDD6F4&animation=twinkling&fontAlignY=70"/>
-<p><img src="https://komarev.com/ghpvc/?username=Angel-LOL0&amp;color=CBA6F7&amp;style=for-the-badge&amp;label=VISITAS" alt="" /></p>
+  <img src="./assets/footer.svg" width="100%" alt="Gracias por visitar mi perfil. ¡Happy coding!" />
+  <br />
+  <img src="https://komarev.com/ghpvc/?username=Angel-LOL0&color=b13e53&style=for-the-badge&label=JUGADORES" alt="Contador de visitas" />
 </div>
