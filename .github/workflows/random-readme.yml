@@ -1,0 +1,39 @@
+name: Rotar README
+
+on:
+  schedule:
+    # Cada hora, en el minuto 7 (el inicio de la hora suele estar más saturado)
+    - cron: "7 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rotar-readme
+  cancel-in-progress: false
+
+jobs:
+  rotate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Elegir el README de esta hora
+        run: python3 scripts/randomize-readme.py
+
+      - name: Guardar el cambio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add README.md
+
+          if git diff --cached --quiet; then
+            echo "El README no cambió."
+          else
+            git commit -m "chore: rotar README del perfil"
+            git push
+          fi

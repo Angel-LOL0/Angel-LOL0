@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="62" viewBox="0 0 800 62" role="img" aria-label="Estadísticas de GitHub"><title>Estadísticas de GitHub</title><style>text{font-family:'JetBrains Mono','Fira Code',Consolas,Menlo,'DejaVu Sans Mono',monospace;white-space:pre}
+.cur{animation:cur 1s steps(1) infinite}@keyframes cur{50%{opacity:0}}
+.ln{animation:ln .5s ease-out both}@keyframes ln{from{opacity:0;transform:translateX(-12px)}}
+.fl{animation:fl 6s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-8px)}}
+.pulse{animation:pl 2s ease-in-out infinite}@keyframes pl{50%{opacity:.25}}
+.bar{animation:bar 4s ease-in-out infinite;transform-box:fill-box;transform-origin:left}@keyframes bar{0%{transform:scaleX(0)}60%,100%{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><clipPath id="c"><rect x="0" y="0" width="800" height="62" rx="10" fill="#272822" /></clipPath><g clip-path="url(#c)"><rect x="0" y="0" width="800" height="62" rx="0" fill="#1e1f1c" /><rect x="12" y="10" width="776" height="52" rx="6" fill="#272822" /><rect x="12" y="10" width="776" height="3" rx="0" fill="#a6e22e" /><text x="34" y="44" font-size="21" fill="#f8f8f2" xml:space="preserve" font-weight="700"><tspan fill="#a6e22e"># </tspan><tspan fill="#f8f8f2">Estadísticas de GitHub</tspan></text><text x="766" y="42" font-size="13" fill="#75715e" xml:space="preserve" text-anchor="end">stats.py  ×</text></g></svg>

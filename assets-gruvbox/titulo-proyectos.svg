@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="54" viewBox="0 0 800 54" role="img" aria-label="Proyectos destacados"><title>Proyectos destacados</title><style>text{font-family:'JetBrains Mono','Fira Code',Consolas,Menlo,'DejaVu Sans Mono',monospace}
+.spin{animation:spin 3s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes spin{to{transform:rotate(360deg)}}
+.tw{animation:tw 3s ease-in-out infinite}@keyframes tw{50%{opacity:.15}}
+.eq{animation:eq .9s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom}@keyframes eq{from{transform:scaleY(.2)}to{transform:scaleY(1)}}
+.fire{animation:fire .7s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom}@keyframes fire{to{transform:scale(.88,1.14)}}
+.spark{animation:spark 3s ease-out infinite;opacity:0}@keyframes spark{0%{transform:translate(0,0);opacity:1}100%{transform:translate(14px,-60px);opacity:0}}
+.cur{animation:cur 1s steps(1) infinite}@keyframes cur{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.spark{opacity:.7}}</style><clipPath id="c"><rect x="0" y="0" width="800" height="54" rx="10" fill="#282828" /></clipPath><g clip-path="url(#c)"><rect x="0" y="0" width="800" height="54" rx="0" fill="#3c3836" /><rect x="0" y="0" width="60" height="54" rx="0" fill="#fe8019" /><path d="M60 0l22 27l-22 27z" fill="#fe8019" /><text x="32" y="34" font-size="20" fill="#1d2021" text-anchor="middle" font-weight="700">4</text><text x="104" y="35" font-size="22" fill="#ebdbb2" font-weight="700">Proyectos destacados</text><rect x="630" y="13" width="150" height="28" rx="4" fill="#1d2021" /><text x="705" y="32" font-size="13" fill="#fe8019" text-anchor="middle">4:projects*</text></g></svg>

@@ -15,16 +15,16 @@
 
 ```javascript
 const developer = {
-    nombre: "Angel Salvador",
-    ubicación: "🌎 Estado de México, México",
-    código: ["JavaScript", "Python", "TypeScript"],
-    tecnologías: {
-        frontend: ["React", "Astro"],
-        backend: ["Node.js", "Express", "FastAPI"],
-        databases: ["MongoDB"],
-    },
-    actualmenteLearning: "Rust 🦀",
-    hobbies: ["☕ Café", "🎮 Gaming", "📚 Lectura"]
+  nombre: "Angel Salvador",
+  ubicación: "🌎 Estado de México, México",
+  código: ["JavaScript", "Python", "TypeScript"],
+  tecnologías: {
+    frontend: ["React", "Astro"],
+    backend: ["Node.js", "Express", "FastAPI"],
+    databases: ["MongoDB"],
+  },
+  actualmenteLearning: "Rust 🦀",
+  hobbies: ["☕ Café", "🎮 Gaming", "📚 Lectura"],
 };
 ```
 
@@ -74,7 +74,7 @@ const developer = {
   <img src="https://streak-stats.demolab.com/?user=Angel-LOL0&background=1A1C2C&border=FFCD75&stroke=566C86&ring=73EFF7&fire=EF7D57&currStreakLabel=FFCD75&sideLabels=73EFF7&currStreakNum=F4F4F4&sideNums=F4F4F4&dates=94B0C2&border_radius=0" alt="Racha de contribuciones" />
 
   <h3>🐍 Minijuego: la serpiente de mis contribuciones</h3>
-  <img src="https://raw.githubusercontent.com/Angel-LOL0/Angel-LOL0/output/snake.svg" width="100%" alt="Serpiente recorriendo el gráfico de contribuciones" />
+  <img src="https://raw.githubusercontent.com/Angel-LOL0/Angel-LOL0/output/snake-personal.svg" width="100%" alt="Serpiente recorriendo el gráfico de contribuciones" />
 </div>
 
 <img src="./assets/titulo-misiones.svg" width="100%" alt="Misiones: proyectos destacados" />

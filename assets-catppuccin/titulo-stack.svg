@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="60" viewBox="0 0 800 60" role="img" aria-label="Stack tecnológico"><title>Stack tecnológico</title><style>text{font-family:'JetBrains Mono','Fira Code',Consolas,Menlo,'DejaVu Sans Mono',monospace}
+.fl{animation:fl 5s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-6px)}}
+.tw{animation:tw 3s ease-in-out infinite}@keyframes tw{50%{opacity:.2}}
+.st{animation:st 3s ease-out infinite;opacity:0}@keyframes st{0%{transform:translateY(8px);opacity:0}40%{opacity:.8}100%{transform:translateY(-16px);opacity:0}}
+.cur{animation:cur 1s steps(1) infinite}@keyframes cur{50%{opacity:0}}
+.tail{animation:tail 3s ease-in-out infinite;transform-box:fill-box;transform-origin:0% 100%}@keyframes tail{50%{transform:rotate(-10deg)}}
+.z{animation:st 4s ease-out infinite;opacity:0}
+.w1{animation:wv 12s linear infinite}.w2{animation:wv 18s linear infinite reverse}@keyframes wv{to{transform:translateX(-400px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.st,.z{opacity:.6}}</style><rect x="0" y="0" width="800" height="60" rx="12" fill="#1e1e2e" /><rect x="0" y="0" width="8" height="60" rx="4" fill="#a6e3a1" /><text x="30" y="38" font-size="22" fill="#a6e3a1" font-weight="700">Stack tecnológico</text><text x="770" y="36" font-size="13" fill="#a6adc8" text-anchor="end"><tspan fill="#a6e3a1">❯ </tspan><tspan fill="#a6adc8">ls ./stack</tspan></text></svg>

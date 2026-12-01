@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="180" viewBox="0 0 800 180" role="img" aria-label="Gracias por visitar mi perfil. Happy coding!"><title>Gracias por visitar mi perfil. Happy coding!</title><style>text{font-family:'JetBrains Mono','Fira Code',Consolas,Menlo,'DejaVu Sans Mono',monospace}
+.fl{animation:fl 5s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-6px)}}
+.tw{animation:tw 3s ease-in-out infinite}@keyframes tw{50%{opacity:.2}}
+.st{animation:st 3s ease-out infinite;opacity:0}@keyframes st{0%{transform:translateY(8px);opacity:0}40%{opacity:.8}100%{transform:translateY(-16px);opacity:0}}
+.cur{animation:cur 1s steps(1) infinite}@keyframes cur{50%{opacity:0}}
+.tail{animation:tail 3s ease-in-out infinite;transform-box:fill-box;transform-origin:0% 100%}@keyframes tail{50%{transform:rotate(-10deg)}}
+.z{animation:st 4s ease-out infinite;opacity:0}
+.w1{animation:wv 12s linear infinite}.w2{animation:wv 18s linear infinite reverse}@keyframes wv{to{transform:translateX(-400px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.st,.z{opacity:.6}}</style><clipPath id="k"><rect x="0" y="0" width="800" height="180" rx="16" fill="#1e1e2e" /></clipPath><g clip-path="url(#k)"><rect x="0" y="0" width="800" height="180" rx="0" fill="#11111b" /><text x="400" y="44" font-size="22" fill="#cdd6f4" text-anchor="middle" font-weight="700">💜 Gracias por visitar mi perfil</text><text x="400" y="78" font-size="18" fill="#cba6f7" text-anchor="middle">Happy Coding!</text><path class="w1" d="M0 118q100 -28 200 0t200 0q100 -28 200 0t200 0q100 -28 200 0t200 0q100 -28 200 0t200 0V180H0z" fill="#cba6f7" opacity="0.55"/><path class="w2" d="M0 136q100 -28 200 0t200 0q100 -28 200 0t200 0q100 -28 200 0t200 0q100 -28 200 0t200 0V180H0z" fill="#89b4fa" opacity="0.5"/><path class="w1" d="M0 156q100 -28 200 0t200 0q100 -28 200 0t200 0q100 -28 200 0t200 0q100 -28 200 0t200 0V180H0z" fill="#f5c2e7" opacity="0.6"/></g></svg>
