@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../assets-tokyonight/hero.svg" width="100%" alt="¡Hola! Soy Angel Salvador, desarrollador full stack" />
+<img src="./assets-tokyonight/hero.svg" width="100%" alt="¡Hola! Soy Angel Salvador, desarrollador full stack" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=4000&pause=1000&color=7DCFFF&center=true&vCenter=true&width=600&lines=Desarrollador+Full+Stack;Amante+del+C%C3%B3digo+Limpio;Siempre+Aprendiendo;Pr%C3%B3xima+parada%3A+Rust+%F0%9F%A6%80" alt="Desarrollador Full Stack, amante del código limpio, siempre aprendiendo" />
 
@@ -15,9 +15,9 @@
 </div>
 
 <a name="sobre-mi"></a>
-<img src="../assets-tokyonight/titulo-sobre-mi.svg" width="100%" alt="Sobre mí" />
+<img src="./assets-tokyonight/titulo-sobre-mi.svg" width="100%" alt="Sobre mí" />
 
-<img src="../assets-tokyonight/mapa-metro.svg" width="100%" alt="Ruta de developer: JavaScript, TypeScript, Python, Full Stack y próxima parada Rust. Estado de México. Café, gaming y lectura." />
+<img src="./assets-tokyonight/mapa-metro.svg" width="100%" alt="Ruta de developer: JavaScript, TypeScript, Python, Full Stack y próxima parada Rust. Estado de México. Café, gaming y lectura." />
 
 ```javascript
 const developer = {
@@ -35,7 +35,7 @@ const developer = {
 ```
 
 <a name="stack"></a>
-<img src="../assets-tokyonight/titulo-stack.svg" width="100%" alt="Stack tecnológico" />
+<img src="./assets-tokyonight/titulo-stack.svg" width="100%" alt="Stack tecnológico" />
 
 <div align="center">
 
@@ -71,7 +71,7 @@ const developer = {
 </div>
 
 <a name="stats"></a>
-<img src="../assets-tokyonight/titulo-stats.svg" width="100%" alt="Estadísticas de GitHub" />
+<img src="./assets-tokyonight/titulo-stats.svg" width="100%" alt="Estadísticas de GitHub" />
 
 <div align="center">
   <img height="180" src="https://github-stats-extended.vercel.app/api?username=Angel-LOL0&show_icons=true&include_all_commits=true&bg_color=1A1B26&title_color=BB9AF7&icon_color=7DCFFF&text_color=C0CAF5&border_color=565F89&border_radius=10" alt="Estadísticas de GitHub de Angel" />
@@ -83,14 +83,14 @@ const developer = {
 </div>
 
 <a name="proyectos"></a>
-<img src="../assets-tokyonight/titulo-proyectos.svg" width="100%" alt="Proyectos destacados" />
+<img src="./assets-tokyonight/titulo-proyectos.svg" width="100%" alt="Proyectos destacados" />
 
 <div align="center">
   <a href="https://github.com/Angel-LOL0/Bajo-del-Radar"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Angel-LOL0&repo=Bajo-del-Radar&bg_color=1A1B26&title_color=BB9AF7&icon_color=7DCFFF&text_color=C0CAF5&border_color=565F89&border_radius=10" alt="Proyecto Bajo del Radar" /></a>
 </div>
 
 <a name="contacto"></a>
-<img src="../assets-tokyonight/titulo-conecta.svg" width="100%" alt="Conecta conmigo" />
+<img src="./assets-tokyonight/titulo-conecta.svg" width="100%" alt="Conecta conmigo" />
 
 <div align="center">
   <a href="https://x.com/angelsa70784544"><img src="https://img.shields.io/badge/X_%2F_Twitter-1A1B26?style=for-the-badge&logo=x&logoColor=1A1B26&labelColor=7DCFFF" alt="X / Twitter" /></a>
@@ -102,7 +102,7 @@ const developer = {
 
 <div align="center">
 
-<img src="../assets-tokyonight/footer.svg" width="100%" alt="Gracias por visitar mi perfil. Happy coding!" />
+<img src="./assets-tokyonight/footer.svg" width="100%" alt="Gracias por visitar mi perfil. Happy coding!" />
 
 <img src="https://komarev.com/ghpvc/?username=Angel-LOL0&color=BB9AF7&style=for-the-badge&label=VISITAS" alt="Contador de visitas" />
 

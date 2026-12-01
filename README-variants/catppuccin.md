@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../assets-catppuccin/hero.svg" width="100%" alt="¡Hola! Soy Angel Salvador, desarrollador full stack" />
+<img src="./assets-catppuccin/hero.svg" width="100%" alt="¡Hola! Soy Angel Salvador, desarrollador full stack" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=4000&pause=1000&color=CBA6F7&center=true&vCenter=true&width=600&lines=Desarrollador+Full+Stack;Amante+del+C%C3%B3digo+Limpio;Siempre+Aprendiendo;Aprendiendo+Rust+%F0%9F%A6%80" alt="Desarrollador Full Stack, amante del código limpio, siempre aprendiendo" />
 
@@ -17,12 +17,12 @@
 </div>
 
 <a name="sobre-mi"></a>
-<img src="../assets-catppuccin/titulo-sobre-mi.svg" width="100%" alt="Sobre mí" />
+<img src="./assets-catppuccin/titulo-sobre-mi.svg" width="100%" alt="Sobre mí" />
 
-<img src="../assets-catppuccin/codigo.svg" width="100%" alt="Angel Salvador, Estado de México. JavaScript, Python y TypeScript. React, Astro, Node.js, Express, FastAPI y MongoDB. Aprendiendo Rust. Café, gaming y lectura." />
+<img src="./assets-catppuccin/codigo.svg" width="100%" alt="Angel Salvador, Estado de México. JavaScript, Python y TypeScript. React, Astro, Node.js, Express, FastAPI y MongoDB. Aprendiendo Rust. Café, gaming y lectura." />
 
 <a name="stack"></a>
-<img src="../assets-catppuccin/titulo-stack.svg" width="100%" alt="Stack tecnológico" />
+<img src="./assets-catppuccin/titulo-stack.svg" width="100%" alt="Stack tecnológico" />
 
 <div align="center">
 
@@ -58,7 +58,7 @@
 </div>
 
 <a name="stats"></a>
-<img src="../assets-catppuccin/titulo-stats.svg" width="100%" alt="Estadísticas de GitHub" />
+<img src="./assets-catppuccin/titulo-stats.svg" width="100%" alt="Estadísticas de GitHub" />
 
 <div align="center">
   <img height="180" src="https://github-stats-extended.vercel.app/api?username=Angel-LOL0&show_icons=true&include_all_commits=true&bg_color=1E1E2E&title_color=CBA6F7&icon_color=F5C2E7&text_color=CDD6F4&border_color=6C7086&border_radius=12" alt="Estadísticas de GitHub de Angel" />
@@ -70,14 +70,14 @@
 </div>
 
 <a name="proyectos"></a>
-<img src="../assets-catppuccin/titulo-proyectos.svg" width="100%" alt="Proyectos destacados" />
+<img src="./assets-catppuccin/titulo-proyectos.svg" width="100%" alt="Proyectos destacados" />
 
 <div align="center">
   <a href="https://github.com/Angel-LOL0/Bajo-del-Radar"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Angel-LOL0&repo=Bajo-del-Radar&bg_color=1E1E2E&title_color=CBA6F7&icon_color=F5C2E7&text_color=CDD6F4&border_color=6C7086&border_radius=12" alt="Proyecto Bajo del Radar" /></a>
 </div>
 
 <a name="contacto"></a>
-<img src="../assets-catppuccin/titulo-conecta.svg" width="100%" alt="Conecta conmigo" />
+<img src="./assets-catppuccin/titulo-conecta.svg" width="100%" alt="Conecta conmigo" />
 
 <div align="center">
   <a href="https://x.com/angelsa70784544"><img src="https://img.shields.io/badge/X_%2F_Twitter-89DCEB?style=for-the-badge&logo=x&logoColor=1E1E2E" alt="X / Twitter" /></a>
@@ -91,7 +91,7 @@
 
 <img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/palette/macchiato.png" width="600" alt="" />
 
-<img src="../assets-catppuccin/footer.svg" width="100%" alt="Gracias por visitar mi perfil. Happy coding!" />
+<img src="./assets-catppuccin/footer.svg" width="100%" alt="Gracias por visitar mi perfil. Happy coding!" />
 
 <img src="https://komarev.com/ghpvc/?username=Angel-LOL0&color=CBA6F7&style=for-the-badge&label=VISITAS" alt="Contador de visitas" />
 

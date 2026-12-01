@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../assets-monokai/hero.svg" width="100%" alt="¡Hola! Soy Angel Salvador, desarrollador full stack" />
+<img src="./assets-monokai/hero.svg" width="100%" alt="¡Hola! Soy Angel Salvador, desarrollador full stack" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=4000&pause=1000&color=66D9EF&center=true&vCenter=true&width=600&lines=Desarrollador+Full+Stack;Amante+del+C%C3%B3digo+Limpio;Siempre+Aprendiendo;Aprendiendo+Rust+%F0%9F%A6%80" alt="Desarrollador Full Stack, amante del código limpio, siempre aprendiendo" />
 
@@ -15,9 +15,9 @@
 </div>
 
 <a name="sobre-mi"></a>
-<img src="../assets-monokai/titulo-sobre-mi.svg" width="100%" alt="Sobre mí" />
+<img src="./assets-monokai/titulo-sobre-mi.svg" width="100%" alt="Sobre mí" />
 
-<img src="../assets-monokai/debugger.svg" width="100%" alt="Angel Salvador, Estado de México. JavaScript, TypeScript y Python. React, Astro, Node.js, Express, FastAPI y MongoDB. Café, gaming y lectura. Próxima meta: Rust." />
+<img src="./assets-monokai/debugger.svg" width="100%" alt="Angel Salvador, Estado de México. JavaScript, TypeScript y Python. React, Astro, Node.js, Express, FastAPI y MongoDB. Café, gaming y lectura. Próxima meta: Rust." />
 
 ```javascript
 const developer = {
@@ -35,7 +35,7 @@ const developer = {
 ```
 
 <a name="stack"></a>
-<img src="../assets-monokai/titulo-stack.svg" width="100%" alt="Stack tecnológico" />
+<img src="./assets-monokai/titulo-stack.svg" width="100%" alt="Stack tecnológico" />
 
 <div align="center">
 
@@ -71,7 +71,7 @@ const developer = {
 </div>
 
 <a name="stats"></a>
-<img src="../assets-monokai/titulo-stats.svg" width="100%" alt="Estadísticas de GitHub" />
+<img src="./assets-monokai/titulo-stats.svg" width="100%" alt="Estadísticas de GitHub" />
 
 <div align="center">
   <img height="180" src="https://github-stats-extended.vercel.app/api?username=Angel-LOL0&show_icons=true&include_all_commits=true&bg_color=272822&title_color=F92672&icon_color=66D9EF&text_color=F8F8F2&border_color=75715E&border_radius=6" alt="Estadísticas de GitHub de Angel" />
@@ -83,14 +83,14 @@ const developer = {
 </div>
 
 <a name="proyectos"></a>
-<img src="../assets-monokai/titulo-proyectos.svg" width="100%" alt="Proyectos destacados" />
+<img src="./assets-monokai/titulo-proyectos.svg" width="100%" alt="Proyectos destacados" />
 
 <div align="center">
   <a href="https://github.com/Angel-LOL0/Bajo-del-Radar"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Angel-LOL0&repo=Bajo-del-Radar&bg_color=272822&title_color=F92672&icon_color=66D9EF&text_color=F8F8F2&border_color=75715E&border_radius=6" alt="Proyecto Bajo del Radar" /></a>
 </div>
 
 <a name="contacto"></a>
-<img src="../assets-monokai/titulo-conecta.svg" width="100%" alt="Conecta conmigo" />
+<img src="./assets-monokai/titulo-conecta.svg" width="100%" alt="Conecta conmigo" />
 
 <div align="center">
   <a href="https://x.com/angelsa70784544"><img src="https://img.shields.io/badge/X_%2F_Twitter-272822?style=for-the-badge&logo=x&logoColor=272822&labelColor=66D9EF" alt="X / Twitter" /></a>
@@ -102,7 +102,7 @@ const developer = {
 
 <div align="center">
 
-<img src="../assets-monokai/footer.svg" width="100%" alt="Gracias por visitar mi perfil. Happy coding!" />
+<img src="./assets-monokai/footer.svg" width="100%" alt="Gracias por visitar mi perfil. Happy coding!" />
 
 <img src="https://komarev.com/ghpvc/?username=Angel-LOL0&color=A6E22E&style=for-the-badge&label=VISITAS" alt="Contador de visitas" />
 

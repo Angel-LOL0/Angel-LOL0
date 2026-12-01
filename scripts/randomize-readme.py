@@ -24,8 +24,8 @@ hour = int(time.time() // 3600)
 selected = themes[hour % len(themes)]
 content = found[selected].read_text(encoding="utf-8")
 
-# Las variantes usan ../assets (se ven bien dentro de su carpeta).
-# En el README principal, que está en la raíz, la ruta debe ser ./assets
+# Las variantes usan ./assets, igual que el README de la raíz.
+# Si alguna variante nueva usa ../assets, se corrige aquí por si acaso.
 content = re.sub(r'(src=")\.\./(assets)', r"\1./\2", content)
 
 # No publicar un README con imágenes locales que no existan

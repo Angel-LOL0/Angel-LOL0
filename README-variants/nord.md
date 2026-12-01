@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../assets-nord/hero.svg" width="100%" alt="¡Hola! Soy Angel Salvador, desarrollador full stack" />
+<img src="./assets-nord/hero.svg" width="100%" alt="¡Hola! Soy Angel Salvador, desarrollador full stack" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=4000&pause=1000&color=88C0D0&center=true&vCenter=true&width=600&lines=Desarrollador+Full+Stack;Amante+del+C%C3%B3digo+Limpio;Siempre+Aprendiendo;Aprendiendo+Rust+%F0%9F%A6%80" alt="Desarrollador Full Stack, amante del código limpio, siempre aprendiendo" />
 
@@ -16,9 +16,9 @@
 </div>
 
 <a name="sobre-mi"></a>
-<img src="../assets-nord/titulo-sobre-mi.svg" width="100%" alt="Sobre mí" />
+<img src="./assets-nord/titulo-sobre-mi.svg" width="100%" alt="Sobre mí" />
 
-<img src="../assets-nord/iceberg.svg" width="100%" alt="Iceberg del developer: Angel Salvador, full stack, Estado de México. JavaScript, TypeScript, Python, React, Astro, Node.js, Express, FastAPI y MongoDB. Aprendiendo Rust. Café, gaming y lectura." />
+<img src="./assets-nord/iceberg.svg" width="100%" alt="Iceberg del developer: Angel Salvador, full stack, Estado de México. JavaScript, TypeScript, Python, React, Astro, Node.js, Express, FastAPI y MongoDB. Aprendiendo Rust. Café, gaming y lectura." />
 
 ```javascript
 const developer = {
@@ -36,7 +36,7 @@ const developer = {
 ```
 
 <a name="stack"></a>
-<img src="../assets-nord/titulo-stack.svg" width="100%" alt="Stack tecnológico" />
+<img src="./assets-nord/titulo-stack.svg" width="100%" alt="Stack tecnológico" />
 <div align="center">
 
 <h3>Lenguajes</h3>
@@ -71,7 +71,7 @@ const developer = {
 </div>
 
 <a name="stats"></a>
-<img src="../assets-nord/titulo-stats.svg" width="100%" alt="Estadísticas de GitHub" />
+<img src="./assets-nord/titulo-stats.svg" width="100%" alt="Estadísticas de GitHub" />
 <div align="center">
   <img height="180" src="https://github-stats-extended.vercel.app/api?username=Angel-LOL0&show_icons=true&include_all_commits=true&bg_color=2E3440&title_color=88C0D0&icon_color=88C0D0&text_color=ECEFF4&border_color=4C566A&border_radius=6" alt="Estadísticas de GitHub de Angel" />
   <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Angel-LOL0&layout=compact&langs_count=8&bg_color=2E3440&title_color=88C0D0&icon_color=88C0D0&text_color=ECEFF4&border_color=4C566A&border_radius=6" alt="Lenguajes más usados" />
@@ -82,13 +82,13 @@ const developer = {
 </div>
 
 <a name="proyectos"></a>
-<img src="../assets-nord/titulo-proyectos.svg" width="100%" alt="Proyectos destacados" />
+<img src="./assets-nord/titulo-proyectos.svg" width="100%" alt="Proyectos destacados" />
 <div align="center">
   <a href="https://github.com/Angel-LOL0/Bajo-del-Radar"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Angel-LOL0&repo=Bajo-del-Radar&bg_color=2E3440&title_color=88C0D0&icon_color=88C0D0&text_color=ECEFF4&border_color=4C566A&border_radius=6" alt="Proyecto Bajo del Radar" /></a>
 </div>
 
 <a name="contacto"></a>
-<img src="../assets-nord/titulo-conecta.svg" width="100%" alt="Conecta conmigo" />
+<img src="./assets-nord/titulo-conecta.svg" width="100%" alt="Conecta conmigo" />
 <div align="center">
   <a href="https://x.com/angelsa70784544"><img src="https://img.shields.io/badge/X_%2F_Twitter-2E3440?style=for-the-badge&logo=x&logoColor=2E3440&labelColor=88C0D0" alt="X / Twitter" /></a>
   <a href="https://angel-portfolio-web.netlify.app"><img src="https://img.shields.io/badge/Portfolio-2E3440?style=for-the-badge&logo=googlechrome&logoColor=2E3440&labelColor=B48EAD" alt="Portfolio" /></a>
@@ -100,7 +100,7 @@ const developer = {
 <div align="center">
 
 
-<img src="../assets-nord/footer.svg" width="100%" alt="Gracias por visitar mi perfil. Happy coding!" />
+<img src="./assets-nord/footer.svg" width="100%" alt="Gracias por visitar mi perfil. Happy coding!" />
 
 <img src="https://komarev.com/ghpvc/?username=Angel-LOL0&color=A3BE8C&style=for-the-badge&label=VISITAS" alt="Contador de visitas" />
 

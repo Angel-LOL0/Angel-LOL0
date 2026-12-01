@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="../assets/hero.svg" width="100%" alt="¡Hola, mundo! Soy Angel Salvador, desarrollador full stack" />
+<img src="./assets/hero.svg" width="100%" alt="¡Hola, mundo! Soy Angel Salvador, desarrollador full stack" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=3500&pause=1000&color=73EFF7&center=true&vCenter=true&width=600&height=50&lines=Desarrollador+Full+Stack;Amante+del+c%C3%B3digo+limpio;Siempre+aprendiendo;Subiendo+de+nivel+en+Rust..." alt="Desarrollador Full Stack, amante del código limpio, siempre aprendiendo" />
 
 </div>
 
-<img src="../assets/titulo-sobre-mi.svg" width="100%" alt="Sobre mí" />
+<img src="./assets/titulo-sobre-mi.svg" width="100%" alt="Sobre mí" />
 
-<img src="../assets/player-card.svg" width="100%" alt="Angel Salvador, desarrollador full stack del Estado de México. JavaScript, TypeScript y Python. Aprendiendo Rust. Café, gaming y lectura." />
+<img src="./assets/player-card.svg" width="100%" alt="Angel Salvador, desarrollador full stack del Estado de México. JavaScript, TypeScript y Python. Aprendiendo Rust. Café, gaming y lectura." />
 
 <details>
 <summary><b>🕹️ Ver código fuente del personaje</b></summary>
@@ -30,7 +30,7 @@ const developer = {
 
 </details>
 
-<img src="../assets/titulo-inventario.svg" width="100%" alt="Inventario: stack tecnológico" />
+<img src="./assets/titulo-inventario.svg" width="100%" alt="Inventario: stack tecnológico" />
 
 <div align="center">
 
@@ -65,7 +65,7 @@ const developer = {
 
 </div>
 
-<img src="../assets/titulo-stats.svg" width="100%" alt="Estadísticas de GitHub" />
+<img src="./assets/titulo-stats.svg" width="100%" alt="Estadísticas de GitHub" />
 
 <div align="center">
   <img height="180" src="https://github-stats-extended.vercel.app/api?username=Angel-LOL0&show_icons=true&include_all_commits=true&bg_color=1A1C2C&title_color=FFCD75&icon_color=73EFF7&text_color=F4F4F4&border_color=FFCD75&border_radius=0" alt="Estadísticas de GitHub de Angel" />
@@ -77,7 +77,7 @@ const developer = {
   <img src="https://raw.githubusercontent.com/Angel-LOL0/Angel-LOL0/output/snake-personal.svg" width="100%" alt="Serpiente recorriendo el gráfico de contribuciones" />
 </div>
 
-<img src="../assets/titulo-misiones.svg" width="100%" alt="Misiones: proyectos destacados" />
+<img src="./assets/titulo-misiones.svg" width="100%" alt="Misiones: proyectos destacados" />
 
 <div align="center">
   <a href="https://github.com/Angel-LOL0/Bajo-del-Radar">
@@ -85,7 +85,7 @@ const developer = {
   </a>
 </div>
 
-<img src="../assets/titulo-conecta.svg" width="100%" alt="Conecta conmigo" />
+<img src="./assets/titulo-conecta.svg" width="100%" alt="Conecta conmigo" />
 
 <div align="center">
   <a href="https://x.com/angelsa70784544"><img src="https://img.shields.io/badge/X_%2F_Twitter-1A1C2C?style=for-the-badge&logo=x&logoColor=black&labelColor=41A6F6" alt="X / Twitter" /></a>
@@ -96,7 +96,7 @@ const developer = {
 <br />
 
 <div align="center">
-  <img src="../assets/footer.svg" width="100%" alt="Gracias por visitar mi perfil. ¡Happy coding!" />
+  <img src="./assets/footer.svg" width="100%" alt="Gracias por visitar mi perfil. ¡Happy coding!" />
   <br />
   <img src="https://komarev.com/ghpvc/?username=Angel-LOL0&color=b13e53&style=for-the-badge&label=JUGADORES" alt="Contador de visitas" />
 </div>
