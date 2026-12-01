@@ -23,7 +23,6 @@ jobs:
             dist/snake-tokyonight.svg?color_snake=#f7768e&color_dots=#24283b,#3d59a1,#7aa2f7,#7dcfff,#bb9af7
             dist/snake-gruvbox.svg?color_snake=#fe8019&color_dots=#3c3836,#79740e,#98971a,#b8bb26,#fabd2f
             dist/snake-monokai.svg?color_snake=#f92672&color_dots=#3e3d32,#66d9ef,#a6e22e,#e6db74,#fd971f
-            dist/snake-oregon.svg?color_snake=#f2b84b&color_dots=#1b2f36,#1e4038,#2f5b4a,#9bbf7a,#e4d5ae
             dist/snake-nord.svg?color_snake=#bf616a&color_dots=#3b4252,#4c566a,#5e81ac,#88c0d0,#eceff4
 
       - uses: crazy-max/ghaction-github-pages@v4

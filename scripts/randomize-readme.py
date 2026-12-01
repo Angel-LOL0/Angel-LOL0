@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent
 VARIANTS = ROOT / "README-variants"
 
 # Orden de la rotación. Un .md nuevo en README-variants/ se agrega al final.
-ORDER = ["personal", "catppuccin", "tokyonight", "gruvbox", "monokai", "oregon", "nord"]
+ORDER = ["personal", "catppuccin", "tokyonight", "gruvbox", "monokai", "nord"]
 
 found = {path.stem: path for path in VARIANTS.glob("*.md")}
 themes = [name for name in ORDER if name in found]
